@@ -1,0 +1,39 @@
+# KE4CON Engineering Standard — warns (never fails) when this project's copy of the standard is behind.
+# Copy to .github/workflows/standard-check.yml. Requires standards/VERSION (written by sync_standard.py).
+name: Engineering standard
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  schedule:
+    - cron: '17 6 * * 1'   # Mondays, so a new standard version is noticed even when nothing is pushed
+
+permissions:
+  contents: read
+
+jobs:
+  standard-check:
+    name: Standard is current
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Compare standards/VERSION with the latest standard
+        env:
+          STANDARD_REPO: KE4CON/Engineering-Standards
+        run: |
+          set -u
+          if [ ! -f standards/VERSION ]; then
+            echo "::warning title=Engineering standard::This project has no standards/ folder. Adopt the standard (ADOPTION.md)."
+            exit 0
+          fi
+          local_v=$(tr -d '[:space:]' < standards/VERSION)
+          latest_v=$(curl -fsSL "https://raw.githubusercontent.com/${STANDARD_REPO}/main/VERSION" | tr -d '[:space:]') || {
+            echo "::warning title=Engineering standard::Could not read the latest version (network); skipped."
+            exit 0
+          }
+          echo "This project: ${local_v}   Latest: ${latest_v}"
+          if [ "${local_v}" != "${latest_v}" ]; then
+            echo "::warning title=Engineering standard::standards/ is version ${local_v}; the latest is ${latest_v}. Re-sync with sync_standard.py and read the standard's CHANGELOG."
+          fi

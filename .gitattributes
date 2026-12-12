@@ -1,0 +1,16 @@
+# Shell scripts must always use LF line endings, even when checked out on Windows,
+# or they fail on the Linux/macOS GitHub runners and on the Raspberry Pi.
+*.sh text eol=lf
+
+# Treat binary assets as binary so end-of-line normalization never touches them.
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.wav  binary
+
+# Files installed on Linux (udev rule, systemd unit) must stay LF.
+*.rules   text eol=lf
+*.service text eol=lf
