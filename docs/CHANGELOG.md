@@ -8,7 +8,7 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ## 2026-12-13
 
-### The build plan as a printable PDF (PR #N)
+### The build plan as a printable PDF (PR #8)
 
 - The home station and 44Net lab build plan is now also a Word document and a printable PDF in the house
   style, beside the plan in `docs/internal/planning/`. They are made from the plan itself by
