@@ -84,6 +84,6 @@ Each step depends on the one before it, so do them in order (standard P1).
   club's 44Net account): does it exist, and is it still part of the plan?
 - **ke4con.net and 44Net:** the owner mentioned using ke4con.net for "44Net Connect"; how (if at all)
   the website relates to the lab is not decided.
-- **Pull request #5 (AROC Dashboard)** was written for a FortiGate firewall, a Cisco SG300 switch and
-  an HP server with Proxmox — equipment that appears in none of the other plans. Whether that
-  equipment exists is not known.
+- ~~Pull request #5 (AROC Dashboard)~~ — **settled 2026-12-13:** it was written for a FortiGate
+  firewall, a Cisco SG300 switch and an HP server with Proxmox; the owner has none of these, so the PR
+  was closed (its branch is kept in case a status board is wanted later).
