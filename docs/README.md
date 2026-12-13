@@ -9,6 +9,8 @@ root `README.md` and `AROC-STD-0002 Engineering Standards` for what each one is 
   matching every other KE4CON repo). Every formal document's `build.py`, wherever it
   lives in this repo, imports this one file. There is exactly one copy — never fork it
   per document.
+- **`docs_generators/make_pdf.py` + `word_pdf.ps1`** — the KE4CON Engineering Standard's PDF maker
+  (template, copied unchanged): Word on Windows, LibreOffice elsewhere, with a filled-in Contents page.
 - **`internal/`** — engineering-only material: recovered project history, planning
   notes, anything a reader of the published library doesn't need to see. See
   `internal/README.md`.

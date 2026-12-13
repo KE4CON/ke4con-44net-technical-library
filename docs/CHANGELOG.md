@@ -8,6 +8,13 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ## 2026-12-13
 
+### The build plan as a printable PDF (PR #8)
+
+- The home station and 44Net lab build plan is now also a Word document and a printable PDF in the house
+  style, beside the plan in `docs/internal/planning/`. They are made from the plan itself by
+  `build_home_plan.py`, so they always match it. The network diagram was redrawn narrower so it fits the
+  page.
+
 ### The home station and 44Net lab build plan, written down (PR #7)
 
 - A new planning page records what was decided for the home station and the 44Net lab, what is owned

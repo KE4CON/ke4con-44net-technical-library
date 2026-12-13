@@ -23,20 +23,24 @@
 ## The design (decided)
 
 ```
-Internet ── cable modem ── house router ── HOUSE NETWORK
-                                 │           Wi-Fi (home, IoT, guest), house switch,
-                                 │           NAS, PCs, TV, house server (BOSGAME)
-                                 │
-                            BEELINK EQi12  ← 44Net router + firewall; the ONLY door between the zones
-                                 │          WireGuard tunnel out to 44Net Connect
-                                 │
-                            44NET LAB (44.27.30.104/29), its own switch
-                              .105  Beelink, lab-side port (lab gateway)
-                              .106  Pi 5 — Docker lab server
-                              .107  Pi 5 — Direwolf, APRS, packet, Winlink
-                              .108  Pi 5 — AllStarLink
-                              .109  Pi 5 — OpenWebRX (web SDR)
-                              .110  spare
+Internet -- cable modem -- house router
+                               |
+             HOUSE NETWORK  ---+--- Wi-Fi (home, IoT, guest)
+                               +--- house switch: NAS, PCs, TV,
+                               |    house server (BOSGAME)
+                               |
+                         BEELINK EQi12
+             44Net router + firewall: the ONLY door
+             between the two zones; WireGuard tunnel
+             out to 44Net Connect
+                               |
+             44NET LAB 44.27.30.104/29 (own switch)
+               .105  Beelink, lab-side port (gateway)
+               .106  Pi 5 - Docker lab server
+               .107  Pi 5 - Direwolf, APRS, packet, Winlink
+               .108  Pi 5 - AllStarLink
+               .109  Pi 5 - OpenWebRX (web SDR)
+               .110  spare
 ```
 
 - The house cannot reach the lab, and the lab cannot reach the house. The house router gets **no**
