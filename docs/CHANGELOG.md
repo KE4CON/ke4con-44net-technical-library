@@ -8,7 +8,7 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ## 2026-12-13
 
-### The home station and 44Net lab build plan, written down (PR #N)
+### The home station and 44Net lab build plan, written down (PR #7)
 
 - A new planning page records what was decided for the home station and the 44Net lab, what is owned
   and what still has to be bought, and the order to build it in. Nothing is built yet: the 44Net plan
