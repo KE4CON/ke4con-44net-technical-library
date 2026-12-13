@@ -6,6 +6,17 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ---
 
+## 2026-12-13
+
+### The home station and 44Net lab build plan, written down (PR #N)
+
+- A new planning page records what was decided for the home station and the 44Net lab, what is owned
+  and what still has to be bought, and the order to build it in. Nothing is built yet: the 44Net plan
+  was written at the previous house and never put in place. The Beelink EQi12 is chosen as the 44Net
+  router and firewall. The FieldCommand field kit is a separate thing and is left out.
+
+---
+
 ## 2026-12-12
 
 ### Adopted the KE4CON Engineering Standard 1.2.2 — registration (Pass 1)

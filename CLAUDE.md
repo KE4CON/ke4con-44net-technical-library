@@ -95,6 +95,11 @@ not deleted, at `99 Archive/0003A-chatgpt-draft-rev0.1/`.
   whether the standalone software repos (APRS-Command, FieldCommand-IMS, etc.) get
   absorbed into `03 Software Development` or stay independent and just get linked/
   documented from here (raised 2026-08-25, undecided)
+- 🟡 **Home station + 44Net lab: planned, not built** (2026-12-13). The build plan, equipment and
+  build order are in `docs/internal/planning/home-station-and-44net-build-plan.md`: the Beelink EQi12
+  becomes the 44Net router/firewall, the BOSGAME P2 Plus the house server; the lab Pis are not bought
+  and the house network is not built yet. The FieldCommand IMS field kit is a separate thing (its
+  own Raspberry Pis) and is not part of this plan.
 
 The README's own "Current Status" section should always **link here**, not restate this
 list — this file is authoritative; update it in the same commit that completes a
