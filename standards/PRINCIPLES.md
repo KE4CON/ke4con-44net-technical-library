@@ -1,6 +1,6 @@
 # Engineering and Design Principles
 
-*KE4CON Engineering Standard v1.2.2 — the standing rules every decision follows.*
+*KE4CON Engineering Standard v1.4.1 — the standing rules every decision follows.*
 
 > **In a nutshell.** Order the work so nothing finished has to be redone. Never guess — and verify
 > independently. Only claim what you can test.
@@ -212,6 +212,22 @@ answered differently. (Examples: the framework-version decisions in STACK-DOTNET
 
 **How.** Use the decision-record format in AUDIT-TRAIL.md. "Do not revisit without new evidence" means
 exactly that.
+
+**Before recommending anything**, review the entire available conversation chain, including earlier
+recommendations, related discussions, owner corrections and commitments. Check current project files
+and the shared decision record.
+Distinguish a proposal from an approved choice. For purchases, check what was deferred, ordered or
+received. Do not schedule work as immediately possible if a prerequisite is missing.
+
+If relevant history is missing, say what you could not verify. Ask a focused question if the gap
+could change the recommendation. Correct factual errors explicitly. If the owner changes direction
+or new evidence warrants a review, name the previous choice and explain what changed. Compare both
+options against the same criteria and describe the impact on cost, timing and completed work.
+Keep the existing choice until the owner approves a replacement. Record the decision and its reason
+where both Claude and Codex can read it.
+
+On December 14, 2026, advice assumed deferred equipment was available and then switched a selected
+component without explanation. Checking the record first prevents unnecessary purchases and rework.
 
 ## P13 · One source of truth for every generated file
 

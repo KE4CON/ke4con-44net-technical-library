@@ -1,6 +1,6 @@
 # KE4CON Engineering Standard — Essentials
 
-*Version 1.2.2. The rules that apply in every session of every project. This file is what projects
+*Version 1.4.1. The rules that apply in every session of every project. This file is what projects
 import into CLAUDE.md; the full documents (same folder) give the reasons and details — read them when
 the task calls for it.*
 
@@ -29,7 +29,11 @@ the task calls for it.*
 - **P10 Every bug gets a regression test** before moving on.
 - **P11 Trust evidence, not memory.** Build and test before changing anything. Check status claims against the
   code and `git log`. After a large write, check size/line count and read both ends.
-- **P12 Record decisions** with findings, choice, and what would reopen them ("do not revisit without new evidence").
+- **P12 Record decisions** with findings, choice and what would reopen them. Before recommending anything,
+  review the entire available conversation chain, prior advice, corrections, current files, shared decisions
+  and purchase status. Flag missing history and ask if it matters. Correct errors explicitly. Revisit a
+  choice only on new evidence or owner direction. Explain the old choice, evidence, comparison and impact.
+  Keep the choice until the owner approves a change, then update the shared record.
 - **P13 One source of truth** per generated file, declared in a manifest; never hand-edit generated output;
   regenerate in the same commit as the edit; a CI drift guard (date stamps masked) enforces it.
 - **P14 Ask before redesigning**; build phases in order; the backlog is not a plan.
@@ -61,6 +65,8 @@ the task calls for it.*
 ## Workflow (full text: `WORKFLOW.md`)
 - Session start: read CLAUDE.md → build → test → confirm the phase and layer → check open PRs/branches.
 - Branch from latest `main`; draft PR; CI green on the current head; merge; pull `main` on every computer.
+- One open PR per repository at a time (they all touch the changelog); repositories allow merge commits only
+  and delete merged branches automatically.
 - A behavior change updates the user manual, the test checklist and the changelog in the same PR.
 - Docs: edit `docs/<guide>/chapters/*.json`, rebuild with `python docs/build_all.py` (template in
   `templates/`); `--check` is the CI drift guard; PDFs on Windows with Word.
@@ -76,7 +82,13 @@ Write for a non-technical reader who copies literally: plain words, every click 
 an "In a nutshell" first, acronyms spelled out, no literal placeholders, troubleshooting at the end of
 every chapter, American spelling. Acronyms are re-defined in every chapter and highlighted, as are math
 symbols and internal reference codes. House style = **Look B** (Segoe UI, navy `#1F3A5F`, gold `#D9A521`):
-copy the model `style.py`, never retype or reconstruct it; final files are built on Windows. Chapters are grouped by subject with gap numbering. Three guides
+copy the model `style.py`, never retype or reconstruct it; final files are built on Windows. Chapters are grouped by subject with gap numbering. Public manuals are also published as one always-current
+web page (`templates/build_reader.py` + `pages.yml`; PDFs as an optional download; Help → User Manual
+(online) in the program); a private project's manuals are never published. **Every program with a window
+has a visible Help menu (or Help ▾ button) with User Manual (online), What's new and About, and a test
+that fails the build if it goes missing.** Guide pictures are listed in a shot list (AUTO / LIVE / PHOTO);
+one command retakes every AUTO picture from the real program, and a PR that changes a window retakes its
+pictures. Three guides
 per project (Installation, User Manual, Programming), as .docx + printable .pdf, in the standard `docs/` layout.
 
 ## Distribution (full text: `DISTRIBUTION.md`)

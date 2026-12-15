@@ -1,6 +1,6 @@
 # Development Workflow
 
-*KE4CON Engineering Standard v1.2.2 — how work moves from an idea to a release.*
+*KE4CON Engineering Standard v1.4.1 — how work moves from an idea to a release.*
 
 > **In a nutshell.** Start every session by reading CLAUDE.md, then building and testing. Work on a branch,
 > one piece per pull request. CI must be green on Windows, macOS and Linux before merging. Update the docs,
@@ -45,6 +45,16 @@ Projects add their own stack-specific items (for .NET: STACK-DOTNET.md's checkli
 5. Answer review comments; fix the small ones; propose (do not push) the large ones.
 6. Mark ready, merge with a merge commit, delete the branch. Then pull `main` on every computer you work on.
 7. A merged PR is finished. Follow-up work is a new branch from the latest `main` and a new PR.
+8. **One open PR per repository at a time** when PRs touch the same files — and nearly all do, because every
+   PR updates the changelog, the findings ledger and often the guides. Open the next PR only after the
+   previous one is merged. (2026-12-12: four PRs opened together in one repository each conflicted as the
+   one before it merged, three times over — the changelog, its Word file and the regenerated guides.)
+9. **Repository settings** (once per repository, by the owner): allow **merge commits only** (untick squash
+   and rebase merging, so the merge button cannot drift — GitHub remembers the last method used) and turn
+   on **automatically delete head branches**. For every repository of an owner at once, in PowerShell with
+   the GitHub CLI:
+   `gh repo list <owner> --limit 100 --json name --jq '.[].name' | ForEach-Object { gh api -X PATCH "repos/<owner>/$_" -F allow_merge_commit=true -F allow_squash_merge=false -F allow_rebase_merge=false -F delete_branch_on_merge=true --silent; Write-Host "Done: $_" }`
+   (an archived repository answers "read-only" — harmless).
 
 ## 4 · Continuous integration (CI)
 
@@ -75,6 +85,7 @@ workflow still builds unsigned output if signing is ever unavailable. See DISTRI
   | `docs/published/<Project>_Installation_Guide.docx` / `.pdf` + mirror | `docs/installation-guide/chapters/*.json` | `python docs/build_all.py` |
   | `docs/published/<Project>_Changelog.docx` / `.pdf` | `docs/CHANGELOG.md` (hand-written; it *is* the source) | `python docs/build_all.py` |
   | `docs/published/<Project>_Test_Checklist_*.pdf` | `docs/test-checklist/checklist_data.py` | `python docs/test-checklist/build.py` |
+  | Web reader at `https://<owner>.github.io/<repo>/` (public manuals only; not committed) | every `docs/<guide>/chapters/*.json` + `docs/CHANGELOG.md` | built and deployed by `.github/workflows/pages.yml` on every push to `main` (locally: `python docs/build_reader.py`) |
 
 - **One command** rebuilds everything: `python docs/build_all.py` (`--no-pdf` to skip PDFs,
   `--check` for the drift guard).
