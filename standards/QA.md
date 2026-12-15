@@ -1,6 +1,6 @@
 # Quality Assurance (QA) Process
 
-*KE4CON Engineering Standard v1.2.2 — how bugs are found, fixed and kept from coming back.*
+*KE4CON Engineering Standard v1.4.1 — how bugs are found, fixed and kept from coming back.*
 
 > **In a nutshell.** Nothing merges unless it builds with zero warnings and every test passes on Windows,
 > macOS and Linux. Every bug gets a regression test before you move on. Audits use named methods
@@ -58,7 +58,17 @@ Corollary rules:
 
 ### Before a release
 Run **M0 → M1 → M8 → M10** (below), close or explicitly defer every open ledger item, and walk the
-hardware test checklist on every supported platform the release claims.
+hardware test checklist on every supported platform the release claims. Confirm **Help → User Manual
+(online)** opens the current manual and **What's new** shows this release's Change Log entry. Run the
+screenshot capture command and look at every picture that changed; the shot list's LIVE/PHOTO "retake"
+rows are done or explicitly deferred.
+
+### Help menu test (every program with a window)
+A unit test in each program checks, by reading the main window's layout file and the app-info constants,
+that the Help menu or button exists with its three entries (User Manual (online), What's new, About), that
+each entry is wired to its command, and that the manual and What's-new addresses are the published ones.
+A second test runs the commands with a fake opener and checks the addresses passed. DOCUMENTATION.md
+("Manuals on the web") sets the rule; the test is what keeps it from being forgotten.
 
 ---
 

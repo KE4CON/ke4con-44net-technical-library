@@ -1,6 +1,6 @@
 # Adopting the Standard
 
-*KE4CON Engineering Standard v1.2.2 — how a project comes under the standard, and where every project stands.*
+*KE4CON Engineering Standard v1.4.1 — how a project comes under the standard, and where every project stands.*
 
 > **In a nutshell.** Each project adopts the standard in one pull request: copy the standard in, add the
 > CLAUDE.md section, start the changelog and findings ledger, add the CI checks, and write a short
@@ -82,20 +82,21 @@ needs the reason written down (PRINCIPLES.md, P12).
 
 | Project | Visibility | Tier | Status | Notes |
 |---|---|---|---|---|
-| IcomRigControl | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit next | Source of most rules. CLAUDE.md is ~2,400 lines: trimming it to project-specific rules is the main audit task. |
-| SdsStudio | private | Full | ☑ Adopted 1.0.1 (2026-12-12, PR #4); synced 1.2.2 (2026-12-12) | First adopter. Open items from its adoption audit are in its `docs/internal/audit/FINDINGS.md`. |
+| IcomRigControl | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1); adoption audit done and fixed (PRs #167–#177) — Verified/Unverified lists and remaining ☐ items open | Source of most rules. Web manuals live (its reader is the model for `templates/build_reader.py`; it still has its own older colors until it adopts the template). |
+| SdsStudio | public | Full | ☑ Adopted 1.0.1 (2026-12-12, PR #4); synced 1.2.2 (2026-12-12) | First adopter. Open items from its adoption audit are in its `docs/internal/audit/FINDINGS.md`. |
 | FieldCommand-IMS | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | |
 | OpenTrack | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Its Installation and Programming Guides are the house models. |
 | APRS-Command | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Its current User Manual is the depth benchmark and the source of the Look B house style; has transmit-safety gates (P8). |
 | ActivationPlanner | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | |
-| Kestrel | private | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Multi-board hardware project; the incident behind P1 ("Rule #1", order of work). Hardware-heavy: P1 and P2 apply to schematics and layouts as much as code. Its build log is its existing audit trail. |
-| WoodstockWx | private | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Default branch is `master`. |
-| AI-Server | private | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Had no CLAUDE.md before. |
+| Kestrel-Transceiver | public | Full | ◐ Registered 1.2.2 (copied from Kestrel-Archive 2026-12-12) — adoption audit pending | Fresh public copy without history; third-party vendor files left out, with notes saying where to download them. Multi-board hardware project; the incident behind P1 ("Rule #1", order of work). Hardware-heavy: P1 and P2 apply to schematics and layouts as much as code. Its build log is its existing audit trail. |
+| WoodstockWx | private | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Default branch is `master`. Private by the owner's choice: its manuals are not published. |
+| AI-Server | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Had no CLAUDE.md before. |
 | ESV-IDSS-Briefing | private | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Had no CLAUDE.md before. |
-| HSEEP-Exercise-Planner | private | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | |
-| EMS-Guidelines | private | Light | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Document repository. |
+| HSEEP-Exercise-Planner | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | |
+| EMS-Guidelines | private (manuals public) | Light | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Document repository. Code stays private; its manuals are to be published through the shared public manuals repository (DOCUMENTATION.md). |
 | ke4con-44net-technical-library | public | Light | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Reference library. |
 | IPEMA-IMT-ICS | private | Light | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Had no CLAUDE.md before. |
+| Kestrel-Archive | private | None | — | The original Kestrel repository with its full history and vendor files; superseded by Kestrel-Transceiver. |
 | T41 | public (fork) | None | — | Fork of another project. |
 | CrossPlatformAPRS | public (archived) | None | — | Archived; superseded by APRS-Command. |
 | Learning-VS-Code-and-C-sharp | private | None | — | Practice repository. |

@@ -6,6 +6,10 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ---
 
+## 2026-12-14
+
+- **Engineering Standard 1.4.1 (PR #9).** Updated the shared rules from 1.2.2. Before proposing a change, check prior decisions, corrections and commitments. Explain what changed and keep the approved choice until the owner agrees to a replacement.
+
 ## 2026-12-13
 
 ### The build plan as a printable PDF (PR #8)
