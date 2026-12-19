@@ -53,3 +53,7 @@ Scope: <what was covered — and any cap on it>.
 ### 2026-12-12 — Registered under the standard 1.2.2 (Pass 1; tier: Light, provisional)
 Registration only: `standards/`, the CLAUDE.md import, this ledger, the changelog and the version check. Not covered: everything else.
 - ☐ Adoption audit (Pass 2): compare the project with each document in `standards/`, fill in the audit hooks above, record each gap here.
+
+## 2026-12-19 | P17 review pending
+
+Check that a reader can find the relevant local recovery instructions without internet access. Label any steps requiring an administrator. Record assistance needed and results before claiming verification.

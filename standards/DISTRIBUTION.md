@@ -1,6 +1,6 @@
 # Code Signing and Distribution
 
-*KE4CON Engineering Standard v1.4.1 — how every app is built, signed and shipped.*
+*KE4CON Engineering Standard v1.5.0 — how every app is built, signed and shipped.*
 
 > **In a nutshell.** Every app ships **signed** builds: Windows through Azure Trusted Signing, macOS through
 > an Apple Developer ID certificate plus notarization. Both are paid for and set up (confirmed 2026-12-11).

@@ -1,6 +1,6 @@
 # Documentation and Installer Standards
 
-*KE4CON Engineering Standard v1.4.1 — applies to **every** user-facing document (installation guide, user
+*KE4CON Engineering Standard v1.5.0 — applies to **every** user-facing document (installation guide, user
 manual, programming guide, README) and **every** installer or setup script, in every project.*
 
 > **In a nutshell.** Write for a busy, non-technical reader who copies commands literally. Spell out every
