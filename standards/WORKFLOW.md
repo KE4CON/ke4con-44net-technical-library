@@ -1,6 +1,6 @@
 # Development Workflow
 
-*KE4CON Engineering Standard v1.4.1 — how work moves from an idea to a release.*
+*KE4CON Engineering Standard v1.5.0 — how work moves from an idea to a release.*
 
 > **In a nutshell.** Start every session by reading CLAUDE.md, then building and testing. Work on a branch,
 > one piece per pull request. CI must be green on Windows, macOS and Linux before merging. Update the docs,

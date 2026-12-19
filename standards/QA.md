@@ -1,6 +1,6 @@
 # Quality Assurance (QA) Process
 
-*KE4CON Engineering Standard v1.4.1 — how bugs are found, fixed and kept from coming back.*
+*KE4CON Engineering Standard v1.5.0 — how bugs are found, fixed and kept from coming back.*
 
 > **In a nutshell.** Nothing merges unless it builds with zero warnings and every test passes on Windows,
 > macOS and Linux. Every bug gets a regression test before you move on. Audits use named methods
@@ -346,3 +346,7 @@ this time; a method you *haven't* run is where the next bugs are.
 Every audit session adds an entry to the project's **findings ledger** (AUDIT-TRAIL.md): the date, the
 methods run, the scope (and any cap on it), and one line per finding with its status —
 ☑ fixed · ◐ partial · ☐ open · ⏸ won't-fix (with reason). Findings fixed in code also get a changelog entry.
+
+## Emergency operations check (P17)
+
+For operator-facing changes, run the P17 acceptance check in PRINCIPLES.md. Record results by platform, including any help needed. Keep untested paths visible at handoff.

@@ -1,6 +1,6 @@
 # Adopting the Standard
 
-*KE4CON Engineering Standard v1.4.1 — how a project comes under the standard, and where every project stands.*
+*KE4CON Engineering Standard v1.5.0 — how a project comes under the standard, and where every project stands.*
 
 > **In a nutshell.** Each project adopts the standard in one pull request: copy the standard in, add the
 > CLAUDE.md section, start the changelog and findings ledger, add the CI checks, and write a short
@@ -14,7 +14,7 @@
 | Tier | For | Adopts |
 |---|---|---|
 | **Full** | Code projects that ship software | Everything: PRINCIPLES, QA, AUDIT-TRAIL, WORKFLOW, DOCUMENTATION, and the stack file (STACK-DOTNET.md for .NET projects). |
-| **Light** | Document, reference and planning repositories | PRINCIPLES (P2, P3, P5, P11, P12, P13, P16), AUDIT-TRAIL (changelog, decision records, commits/PRs), DOCUMENTATION, WORKFLOW §3 and §7. No code QA. |
+| **Light** | Document, reference and planning repositories | PRINCIPLES (P2, P3, P5, P11, P12, P13, P16, P17), AUDIT-TRAIL (changelog, decision records, commits/PRs), DOCUMENTATION, WORKFLOW §3 and §7. No code QA. |
 | **None** | Forks of other people's projects, archived repositories, practice repositories | Nothing. Listed here so the choice is on record. |
 
 ## The adoption pull request (one per project)
@@ -82,11 +82,11 @@ needs the reason written down (PRINCIPLES.md, P12).
 
 | Project | Visibility | Tier | Status | Notes |
 |---|---|---|---|---|
-| IcomRigControl | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1); adoption audit done and fixed (PRs #167–#177) — Verified/Unverified lists and remaining ☐ items open | Source of most rules. Web manuals live (its reader is the model for `templates/build_reader.py`; it still has its own older colors until it adopts the template). |
+| IcomRigControl | public | Full | 1.5.0 sync planned 2026-12-19.  ◐ Registered 1.2.2 (2026-12-12, Pass 1); adoption audit done and fixed (PRs #167–#177) — Verified/Unverified lists and remaining ☐ items open | Source of most rules. Web manuals live (its reader is the model for `templates/build_reader.py`; it still has its own older colors until it adopts the template). |
 | SdsStudio | public | Full | ☑ Adopted 1.0.1 (2026-12-12, PR #4); synced 1.2.2 (2026-12-12) | First adopter. Open items from its adoption audit are in its `docs/internal/audit/FINDINGS.md`. |
-| FieldCommand-IMS | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | |
+| FieldCommand-IMS | public | Full | 1.5.0 sync planned 2026-12-19.  ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | |
 | OpenTrack | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Its Installation and Programming Guides are the house models. |
-| APRS-Command | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Its current User Manual is the depth benchmark and the source of the Look B house style; has transmit-safety gates (P8). |
+| APRS-Command | public | Full | 1.5.0 sync planned 2026-12-19.  ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Its current User Manual is the depth benchmark and the source of the Look B house style; has transmit-safety gates (P8). |
 | ActivationPlanner | public | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | |
 | Kestrel-Transceiver | public | Full | ◐ Registered 1.2.2 (copied from Kestrel-Archive 2026-12-12) — adoption audit pending | Fresh public copy without history; third-party vendor files left out, with notes saying where to download them. Multi-board hardware project; the incident behind P1 ("Rule #1", order of work). Hardware-heavy: P1 and P2 apply to schematics and layouts as much as code. Its build log is its existing audit trail. |
 | WoodstockWx | private | Full | ◐ Registered 1.2.2 (2026-12-12, Pass 1) — adoption audit pending | Default branch is `master`. Private by the owner's choice: its manuals are not published. |

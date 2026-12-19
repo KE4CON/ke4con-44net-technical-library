@@ -1,6 +1,6 @@
 # KE4CON Engineering Standard — Essentials
 
-*Version 1.4.1. The rules that apply in every session of every project. This file is what projects
+*Version 1.5.0. The rules that apply in every session of every project. This file is what projects
 import into CLAUDE.md; the full documents (same folder) give the reasons and details — read them when
 the task calls for it.*
 
@@ -39,6 +39,11 @@ the task calls for it.*
 - **P14 Ask before redesigning**; build phases in order; the backlog is not a plan.
 - **P15 Lean dependencies** — list a package in CLAUDE.md before adding it; prefer managed/cross-platform; keep CVE pins.
 - **P16 Respect others' work** — no copyrighted product photos, no redistributing manufacturer data, license-check borrowed code.
+
+- **P17 Emergency operations** — Claude and Codex must design for muscle memory under stress.
+  Keep routine actions consistent. Guide setup and recovery with safe, editable defaults on Windows,
+  macOS and Linux. Require no commands, programming or operating system expertise. Preserve offline
+  work and safety gates. Test without a manual and record gaps in the shared handoff.
 
 ## Quality gates (full text: `QA.md`)
 - Every PR: zero warnings and all tests green on Windows, macOS and Linux; docs drift guard passes. Never
