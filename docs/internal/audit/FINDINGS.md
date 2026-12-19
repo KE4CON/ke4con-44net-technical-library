@@ -5,6 +5,14 @@ Every audit and test session, newest first, and what happened to each finding.
 
 Status: ☑ fixed (name the regression test) · ◐ partial · ☐ open · ⏸ won't-fix (give the reason).
 
+## Adoption audit — KE4CON Engineering Standard v1.5.0 (2026-12-19)
+
+Reviewed d66ea9f250 against Engineering-Standards 6dca62e482 (Light). Confirmed the Claude import, version workflow, Git attributes, ignore file and change log. The applicable standard documents matched upstream. This review covers repository setup. Product behavior remains unverified.
+
+- ☐ Principles and audit trail. Record an independent source, relevant decision and observed result for the scenario below.
+- ☐ Documentation. Verify the guide rebuild and drift check or document the equivalent process. No docs/build_all.py was found. Check recovery steps against the current guide.
+- ☐ P17. Use the saved 44Net reference offline to find the isolation check and rollback steps. Verify each reference against its source. Record first use, repeat use and recovery by supported platform, including elapsed time, errors, prompts and help needed.
+
 ## Audit hooks — fill in once, keep current
 
 | Hook | This project |

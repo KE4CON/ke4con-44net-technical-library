@@ -6,6 +6,10 @@ notes the pull request (PR) it landed in, so it can always be traced back in the
 
 ---
 
+## 2026-12-19 — Engineering foundation
+
+- Align Codex and Claude with the Light tier. Record review gaps and the proposed recovery exercise in the findings ledger. No runtime changes.
+
 ## 2026-12-19 — Emergency operations
 
 - Sync KE4CON 1.5.0 for Claude and Codex. P17 review remains open. No operator trial is claimed.
